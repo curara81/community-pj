@@ -84,14 +84,6 @@ const Header = memo(() => {
                     <Heart size={12} />
                     <span className="ml-1">{t('나의 후원', 'My Donations')}</span>
                   </Button>
-                  <Button
-                    onClick={() => window.open("https://docs.google.com/forms/d/e/1FAIpQLSffGIBu7bfcnmBXzVPNvdvBydJg7mdz4I6SP1xguNu8KNVY_Q/viewform", "_blank")}
-                    variant="outline"
-                    size="sm"
-                    className="!border !border-success !text-success !bg-background !px-2 !h-[28px] text-[10px] font-semibold"
-                  >
-                    기부금 영수증
-                  </Button>
                 </div>
               </div>
             )}
@@ -118,14 +110,6 @@ const Header = memo(() => {
               >
                 <Heart size={14} />
                 {t('나의 후원', 'My Donations')}
-              </Button>
-              <Button
-                onClick={() => window.open("https://docs.google.com/forms/d/e/1FAIpQLSffGIBu7bfcnmBXzVPNvdvBydJg7mdz4I6SP1xguNu8KNVY_Q/viewform", "_blank")}
-                variant="outline"
-                size="sm"
-                className="!border-2 !border-success !text-success !bg-background hover:!bg-success hover:!text-success-foreground !h-[36px] !px-3 flex items-center justify-center text-xs font-semibold"
-              >
-                기부금 영수증
               </Button>
             </div>
           </div>

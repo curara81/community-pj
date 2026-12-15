@@ -82,6 +82,11 @@ const NoticeDetail = () => {
                   {notice.action.label}
                   <ArrowRight size={18} />
                 </a>
+                {notice.actionNote && (
+                  <p className="mt-3 text-sm text-muted-foreground leading-relaxed">
+                    {notice.actionNote}
+                  </p>
+                )}
               </div>
             )}
 

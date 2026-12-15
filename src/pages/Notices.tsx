@@ -38,7 +38,7 @@ export const notices: Notice[] = [
     ],
     action: {
       label: "정보 확인하기",
-      url: "https://docs.google.com/forms/d/e/1FAIpQLSffGIBu7bfcnmBXzVPNvdvBydJg7mdz4I6SP1xguNu8KNVY_Q/viewform",
+      url: "https://mrmweb.hsit.co.kr/v2/?server=skiZ1MMB3nSXnYx5MK2cQw==&action=info",
     },
   },
   {

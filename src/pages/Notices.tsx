@@ -6,6 +6,8 @@ import ScrollToTop from "@/components/ScrollToTop";
 import SEOHead from "@/components/SEOHead";
 import { Input } from "@/components/ui/input";
 import { Search } from "lucide-react";
+import receiptGuide1 from "@/assets/notice-2026-receipt-guide-1.png.asset.json";
+import receiptGuide2 from "@/assets/notice-2026-receipt-guide-2.png.asset.json";
 
 export interface Notice {
   id: number;
@@ -15,9 +17,25 @@ export interface Notice {
   likes: number;
   content: string;
   attachment?: { name: string; url: string; downloadName?: string };
+  images?: { src: string; alt: string }[];
 }
 
 export const notices: Notice[] = [
+  {
+    id: 2,
+    title: "2026년 기부금 영수증 발급 안내",
+    author: "관리자",
+    date: "2026-12-15",
+    likes: 0,
+    content: `후원자님 안녕하세요.
+사단법인 컴유니티입니다.
+
+2026년 연말정산을 위한 기부금 영수증 발급 방법을 안내해드립니다.`,
+    images: [
+      { src: receiptGuide1.url, alt: "2026년 기부금영수증 발급 안내 - 표지와 개인정보 확인" },
+      { src: receiptGuide2.url, alt: "2026년 기부금영수증 발급 안내 - 발급 방법과 문의처" },
+    ],
+  },
   {
     id: 1,
     title: "2025년 기부금 모금액 및 활용실적",

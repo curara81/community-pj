@@ -56,6 +56,20 @@ const NoticeDetail = () => {
               {notice.content}
             </div>
 
+            {notice.images && notice.images.length > 0 && (
+              <div className="space-y-4 pb-8">
+                {notice.images.map((img) => (
+                  <img
+                    key={img.src}
+                    src={img.src}
+                    alt={img.alt}
+                    loading="lazy"
+                    className="w-full h-auto rounded-lg border border-border"
+                  />
+                ))}
+              </div>
+            )}
+
             {notice.attachment && (
               <div className="border-t border-border pt-6 pb-8">
                 <p className="text-sm font-semibold text-foreground mb-3">첨부파일</p>

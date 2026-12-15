@@ -1,7 +1,7 @@
 import React, { memo, useCallback, useState } from 'react';
 import { Button } from "@/components/ui/button";
 import { Link } from "react-router-dom";
-import { Languages, Heart, Flower2, Menu, X } from "lucide-react";
+import { Languages, Heart, Flower2, Menu, X, FileText } from "lucide-react";
 import VolunteerModal from "./VolunteerModal";
 import DonationHistoryModal from "./DonationHistoryModal";
 import AuthButton from "./AuthButton";
@@ -78,6 +78,17 @@ const Header = memo(() => {
                   <Button
                     variant="outline"
                     size="sm"
+                    asChild
+                    className="!border !border-primary !text-primary !bg-background !px-2 !h-[28px] text-[10px] font-semibold"
+                  >
+                    <Link to="/notices/2" onClick={() => setIsMobileMenuOpen(false)}>
+                      <FileText size={12} />
+                      <span className="ml-1">{t('기부금 영수증', 'Tax Receipt')}</span>
+                    </Link>
+                  </Button>
+                  <Button
+                    variant="outline"
+                    size="sm"
                     onClick={() => window.open("https://mrmweb.hsit.co.kr/v2/?server=skiZ1MMB3nSXnYx5MK2cQw==&action=info", "_blank")}
                     className="!border !border-accent !text-accent !bg-background !px-2 !h-[28px] text-[10px] font-semibold"
                   >
@@ -101,6 +112,17 @@ const Header = memo(() => {
               >
                 <Languages size={14} />
                 {language === 'ko' ? 'EN' : '한글'}
+              </Button>
+              <Button
+                variant="outline"
+                size="sm"
+                asChild
+                className="!border-2 !border-primary !text-primary !bg-background hover:!bg-primary hover:!text-primary-foreground !h-[36px] !px-3 flex items-center gap-1 text-xs font-semibold"
+              >
+                <Link to="/notices/2">
+                  <FileText size={14} />
+                  {t('기부금 영수증', 'Tax Receipt')}
+                </Link>
               </Button>
               <Button
                 variant="outline"

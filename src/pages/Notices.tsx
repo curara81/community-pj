@@ -6,8 +6,8 @@ import ScrollToTop from "@/components/ScrollToTop";
 import SEOHead from "@/components/SEOHead";
 import { Input } from "@/components/ui/input";
 import { Search } from "lucide-react";
-import receiptGuide1 from "@/assets/notice-2026-receipt-guide-1.png.asset.json";
-import receiptGuide2 from "@/assets/notice-2026-receipt-guide-2.png.asset.json";
+import receiptGuide1 from "@/assets/notice-2026-receipt-guide-1-v2.png.asset.json";
+import receiptGuide2 from "@/assets/notice-2026-receipt-guide-2-v2.png.asset.json";
 
 export interface Notice {
   id: number;

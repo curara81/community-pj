@@ -29,8 +29,8 @@ const faqItems = [
   {
     question: "기부금 영수증은 어떻게 받나요?",
     questionEn: "How do I get a donation receipt?",
-    answer: "국세청 연말정산 간소화 서비스를 통해 자동으로 조회 가능합니다. 상단의 '기부금 영수증' 버튼을 참고해주세요.",
-    answerEn: "You can check automatically through the NTS year-end tax settlement service. Please refer to the 'Donation Receipt' button at the top.",
+    answer: "국세청 연말정산 간소화 서비스를 통해 자동으로 조회 가능합니다. 공지사항 내용을 참고해주세요.",
+    answerEn: "You can check automatically through the NTS year-end tax settlement service. Please refer to the notice for details.",
   },
   {
     question: "컴유니티의 주요 사업은 무엇인가요?",

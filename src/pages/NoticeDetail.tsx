@@ -3,7 +3,7 @@ import SimpleHeader from "@/components/SimpleHeader";
 import Footer from "@/components/Footer";
 import ScrollToTop from "@/components/ScrollToTop";
 import SEOHead from "@/components/SEOHead";
-import { Download, FileText, ChevronLeft } from "lucide-react";
+import { Download, FileText, ChevronLeft, ArrowRight } from "lucide-react";
 import { notices } from "./Notices";
 
 const NoticeDetail = () => {
@@ -67,6 +67,21 @@ const NoticeDetail = () => {
                     className="w-full h-auto rounded-lg border border-border"
                   />
                 ))}
+              </div>
+            )}
+
+            {notice.action && (
+              <div className="pb-8">
+                <a
+                  href={notice.action.url}
+                  {...(notice.action.url.startsWith("http")
+                    ? { target: "_blank", rel: "noopener noreferrer" }
+                    : {})}
+                  className="inline-flex items-center gap-2 px-6 py-3 bg-primary text-primary-foreground rounded-md font-semibold hover:opacity-90 transition-opacity"
+                >
+                  {notice.action.label}
+                  <ArrowRight size={18} />
+                </a>
               </div>
             )}
 

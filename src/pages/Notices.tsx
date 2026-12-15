@@ -18,6 +18,7 @@ export interface Notice {
   content: string;
   attachment?: { name: string; url: string; downloadName?: string };
   images?: { src: string; alt: string }[];
+  action?: { label: string; url: string };
 }
 
 export const notices: Notice[] = [
@@ -35,6 +36,10 @@ export const notices: Notice[] = [
       { src: receiptGuide1.url, alt: "2026년 기부금영수증 발급 안내 - 표지와 개인정보 확인" },
       { src: receiptGuide2.url, alt: "2026년 기부금영수증 발급 안내 - 발급 방법과 문의처" },
     ],
+    action: {
+      label: "정보 확인하기",
+      url: "https://docs.google.com/forms/d/e/1FAIpQLSffGIBu7bfcnmBXzVPNvdvBydJg7mdz4I6SP1xguNu8KNVY_Q/viewform",
+    },
   },
   {
     id: 1,

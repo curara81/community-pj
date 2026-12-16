@@ -29,7 +29,7 @@ export const notices: Notice[] = [
     author: "관리자",
     date: "2026-12-15",
     likes: 0,
-    content: `후원자님 안녕하세요.
+    content: `안녕하세요.
 사단법인 컴유니티입니다.
 
 2026년 연말정산을 위한 기부금 영수증 발급 방법을 안내해드립니다.`,

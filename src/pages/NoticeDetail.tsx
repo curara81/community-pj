@@ -83,7 +83,7 @@ const NoticeDetail = () => {
                   <ArrowRight size={18} />
                 </a>
                 {notice.actionNote && (
-                  <p className="mt-3 text-sm text-muted-foreground leading-relaxed">
+                  <p className="mt-3 text-sm text-muted-foreground leading-relaxed whitespace-pre-line">
                     {notice.actionNote}
                   </p>
                 )}

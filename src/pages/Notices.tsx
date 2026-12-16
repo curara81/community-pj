@@ -42,7 +42,7 @@ export const notices: Notice[] = [
       url: "https://mrmweb.hsit.co.kr/v2/?server=skiZ1MMB3nSXnYx5MK2cQw==&action=info",
     },
     actionNote:
-      "※ 핸드폰 번호 인증 -> 기본정보 변경 -> 상단에 변경 버튼을 누르시면 정보 수정이 가능합니다.",
+      "※ 핸드폰 번호 인증 -> 기본정보 변경 -> 상단에 '변경' 버튼을 누르시면 정보 수정이 가능합니다.",
   },
   {
     id: 1,

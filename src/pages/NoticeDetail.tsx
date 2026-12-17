@@ -57,7 +57,7 @@ const NoticeDetail = () => {
             </div>
 
             {notice.images && notice.images.length > 0 && (
-              <div className="space-y-4 pb-8">
+              <div className="space-y-6 pb-8">
                 {notice.images.map((img) => (
                   <img
                     key={img.src}

@@ -77,7 +77,7 @@ const NoticeDetail = () => {
                   {...(notice.action.url.startsWith("http")
                     ? { target: "_blank", rel: "noopener noreferrer" }
                     : {})}
-                  className="inline-flex items-center gap-2 px-6 py-3 bg-primary text-primary-foreground rounded-md font-semibold hover:opacity-90 transition-opacity"
+                  className="inline-flex items-center gap-2 px-7 py-3.5 bg-[#f08300] text-primary-foreground rounded-md text-base font-bold shadow-sm hover:opacity-90 transition-opacity"
                 >
                   {notice.action.label}
                   <ArrowRight size={18} />

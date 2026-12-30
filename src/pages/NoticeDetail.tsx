@@ -87,6 +87,14 @@ const NoticeDetail = () => {
                     {notice.actionNote}
                   </p>
                 )}
+                {notice.actionImage && (
+                  <img
+                    src={notice.actionImage.src}
+                    alt={notice.actionImage.alt}
+                    loading="lazy"
+                    className="mt-6 w-full h-auto rounded-lg border border-border"
+                  />
+                )}
               </div>
             )}
 

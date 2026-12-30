@@ -8,6 +8,7 @@ import { Input } from "@/components/ui/input";
 import { Search } from "lucide-react";
 import receiptGuide1 from "@/assets/notice-2026-receipt-guide-1-v2.png.asset.json";
 import receiptGuide2 from "@/assets/notice-2026-receipt-guide-2-v2.png.asset.json";
+import receiptSteps from "@/assets/notice-2026-receipt-steps.png.asset.json";
 
 export interface Notice {
   id: number;
@@ -20,6 +21,7 @@ export interface Notice {
   images?: { src: string; alt: string }[];
   action?: { label: string; url: string };
   actionNote?: string;
+  actionImage?: { src: string; alt: string };
 }
 
 export const notices: Notice[] = [
@@ -43,6 +45,10 @@ export const notices: Notice[] = [
     },
     actionNote:
       "※ 핸드폰 번호 인증 -> 기본정보 변경 -> 상단에 '변경' 버튼을 누르시면 정보 수정이 가능합니다.\n※ 최초 1회 등록 후에는 매년 자동 반영됩니다.\n※ 자녀 이름으로 후원해주신 경우 자녀 이름, 부모님 전화번호를 입력하여 인증해주세요.",
+    actionImage: {
+      src: receiptSteps.url,
+      alt: "핸드폰 인증 후 기본정보 변경 방법 안내",
+    },
   },
   {
     id: 1,
